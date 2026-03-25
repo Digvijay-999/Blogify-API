@@ -14,6 +14,8 @@ const {requestLogger,errorHandler} = require('./middleware');
 // const requestLogger = require('../middleware/requestlogger');
 // const errorHandler = require('../middleware/errorhandler');
 
+const connectDB = require("./config/db");
+connectDB();
 // Welcome route
 app.get('/', (req, res) => {
   res.send('Welcome to the Blogify API!');
